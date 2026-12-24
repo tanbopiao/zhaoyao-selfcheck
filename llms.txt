@@ -1,0 +1,27 @@
+# zhaoyao-selfcheck
+
+> 智能体工作台安全自查工具箱：MCP 配置清点、提示注入防火墙自测、A2A 端点冒烟，一条命令出报告。纯标准库，离线可跑，缺件优雅降级。
+
+## 产品货架
+
+- selfcheck.py：统一自查 CLI（三查合一，支持 --only 单查、--corpus 自定义语料、--a2a-url 端点冒烟）
+- samples/attack_corpus.json：10 类攻击族通用测试样例集（自写通用话术）
+- docs/agent-setup.md：智能体自装手册
+- docs/EVIDENCE.md：声称即对账证据包
+
+## 快速命令
+
+```bash
+python selfcheck.py
+python selfcheck.py --only mcp
+python selfcheck.py --only firewall
+python selfcheck.py --only a2a --a2a-url http://127.0.0.1:19091
+```
+
+## 文档
+
+- README.md：为什么需要它 + 用法
+- SKILL.md：技能卡（智能体触发条件与结果解读）
+- AGENTS.md：给智能体的仓库说明
+- docs/agent-setup.md：自装手册
+- docs/EVIDENCE.md：证据与一键复现
