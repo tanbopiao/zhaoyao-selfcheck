@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zhaoyao-selfcheck"
+version = "0.1.0"
+description = "Zhaoyao - one-command security self-check for AI agent workstations: MCP config inventory, prompt-injection firewall self-test, A2A endpoint smoke."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.8"
+authors = [{ name = "tanbopiao" }]
+keywords = ["mcp", "agent-security", "prompt-injection", "a2a", "self-check"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+zhaoyao-selfcheck = "selfcheck:main"
+
+[project.urls]
+Homepage = "https://www.huodouai.com/whitepaper/zhaoyao-selfcheck-20261224.html"
+Repository = "https://github.com/tanbopiao/zhaoyao-selfcheck"
+
+[tool.setuptools]
+py-modules = ["selfcheck"]
